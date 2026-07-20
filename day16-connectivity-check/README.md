@@ -31,7 +31,7 @@ cat results/report-<date>.log
 ```
 ## 🛠 Tools Used
 
-- **ping** → Check if host is reachable.
+- **ping** → Check if host is reachable or not.
 
 - **curl** → Fetch HTTP response (API/Web check).
 
